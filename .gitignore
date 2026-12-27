@@ -1,0 +1,20 @@
+# Lists files Git must never track.
+# Used by Git across the whole project.
+
+# Dependencies
+node_modules/
+
+# Secrets (keep only the example)
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+coverage/
+
+# Logs and OS/editor noise
+*.log
+.DS_Store
+.vscode/
+.idea/
